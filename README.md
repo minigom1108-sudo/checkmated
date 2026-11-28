@@ -1,1 +1,1 @@
-# checkmated
+# checkmater
